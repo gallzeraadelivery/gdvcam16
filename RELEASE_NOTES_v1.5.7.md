@@ -24,7 +24,14 @@ A fonte desta versão é `decompiled/apliqxcam-working`, não o projeto original
 java -jar tools/apktool.jar b --use-aapt2 decompiled/apliqxcam-working -o dist/GDVCam16-1.5.7-unsigned.apk
 ```
 
-Alinhe e assine o resultado com a chave original antes de distribuí-lo como
-atualização. O certificado SHA-256 do APK 1.5.6-exp instalado é
+O APK 1.5.7 para malachite usa um novo certificado SHA-256:
+`76a1eadfa8e573b926dc60e05bbed2035f52706725ab0c415eed08c0f186f02a`.
+Para futuras atualizações por cima desta versão, reutilize essa mesma chave.
+A cópia local fica em `keystore/debug.keystore`, ignorada pelo Git.
+
+O certificado SHA-256 do APK 1.5.6-exp anteriormente instalado era
 `8787d9f6f6190d8129909adc2fdab2489f0424733af1576451a340884ce192f4`.
-A chave privada não faz parte deste repositório.
+A migração entre essas assinaturas exige reinstalação e pode exigir novo login.
+No aparelho de teste, a reinstalação foi autorizada, as preferências e a sessão
+foram restauradas do backup e a permissão de root foi concedida novamente no
+KernelSU para o novo UID do aplicativo. Nenhuma chave privada faz parte do Git.
