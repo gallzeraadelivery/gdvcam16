@@ -53,6 +53,25 @@
       "root": "KernelSU",
       "status": "verified",
       "verifiedAt": "2026-08-20"
+    },
+    {
+      "id": "xiaomi-malachite-os3-0-306",
+      "manufacturer": "Xiaomi",
+      "model": "24090RA29C",
+      "device": "malachite",
+      "hardware": "mt6878",
+      "android": 16,
+      "sdk": 36,
+      "firmware": "OS3.0.306.0.WOOMIXM",
+      "fingerprint": "Redmi/malachite/malachite:16/BP2A.250605.031.A3/OS3.0.306.0.WOOMIXM:user/release-keys",
+      "cameraServerSha256": "1f30248e007d4bf34f86858e27eba0604fdee0b02e4f953e4e7537b91d2e1013",
+      "cameraServerSize": 4047888,
+      "resultOffset": "2547e0",
+      "usageOffset": "22fda0",
+      "root": "KernelSU",
+      "status": "verified",
+      "notes": "Offsets resolved from cameraserver .gnu_debugdata symbols; hook activation, camera preview stability and visual media substitution confirmed on the connected device.",
+      "verifiedAt": "2026-12-07"
     }
   ]
 }

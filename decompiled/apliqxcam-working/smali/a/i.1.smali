@@ -73,40 +73,26 @@
 
     invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
 
+    const-string v1, "1f30248e007d4bf34f86858e27eba0604fdee0b02e4f953e4e7537b91d2e1013"
+
+    const-string v2, "2547e0 22fda0"
+
+    invoke-interface {v0, v1, v2}, Ljava/util/Map;->put(Ljava/lang/Object;Ljava/lang/Object;)Ljava/lang/Object;
+
     return-void
 .end method
 
 .method public static a()Z
     .locals 11
 
-    new-instance v0, Ljava/io/File;
-
     const-string v1, "/data/local/tmp/apexcam/hook.off"
-
-    invoke-direct {v0, v1}, Ljava/io/File;-><init>(Ljava/lang/String;)V
-
-    invoke-virtual {v0}, Ljava/io/File;->isFile()Z
-
-    move-result v0
 
     const/4 v2, 0x1
 
-    if-eqz v0, :cond_0
-
-    return v2
-
-    :cond_0
-    sget-boolean v0, La/i;->d:Z
-
     const/4 v3, 0x0
 
-    if-eqz v0, :cond_1
-
-    return v3
-
-    :cond_1
-    sput-boolean v2, La/i;->d:Z
-
+    # Re-resolve against the current cameraserver on every activation.
+    # hook.off survives OTA updates; its existence does not prove compatibility.
     :try_start_0
     const-string v0, "sha256sum /system/bin/cameraserver 2>/dev/null | awk \'{print $1}\'"
 

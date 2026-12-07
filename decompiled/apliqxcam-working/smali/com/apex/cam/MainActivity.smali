@@ -2600,6 +2600,12 @@
 
     invoke-virtual {p0, v0, v1}, Lcom/apex/cam/MainActivity;->i(Ljava/lang/String;Ljava/lang/String;)V
 
+    const-string v0, "libapexcam_hook_base.so"
+
+    const-string v1, "/data/local/tmp/apexcam/libapexcam_hook_base.so"
+
+    invoke-virtual {p0, v0, v1}, Lcom/apex/cam/MainActivity;->i(Ljava/lang/String;Ljava/lang/String;)V
+
     const-string v0, "libapexcam_hook.so"
 
     const-string v1, "/data/local/tmp/apexcam/libapexcam_hook.so"
